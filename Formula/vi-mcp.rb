@@ -4,8 +4,8 @@
 class ViMcp < Formula
   desc "VI memory as an MCP server for many AI sessions (Streamable HTTP, one process)"
   homepage "https://github.com/imoes/vi-mcp"
-  url "https://github.com/imoes/vi-mcp/releases/download/v0.82.1/vi-mcp-0.82.1.tar.gz"
-  sha256 "670265db692f78e422bb5ac06f4f9bffa47122bbaa38c1a495e10657aa5daceb"
+  url "https://github.com/imoes/vi-mcp/releases/download/v0.82.2/vi-mcp-0.82.2.tar.gz"
+  sha256 "11766ea5c2bdb1e5c073305142ecf501496cb8ae95725a8ef572e0c577294a37"
   license "AGPL-3.0-or-later"
 
   depends_on "python@3.13"
